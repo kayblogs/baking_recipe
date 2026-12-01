@@ -1,0 +1,33 @@
+baking-recipes/
+├── public/
+│   └── data/
+│       └── recipes.json         # At least 10 baking recipes
+├── src/
+│   ├── components/              # At least 6 reusable components
+│   │   ├── Layout.tsx           # Shared header, nav, and footer
+│   │   ├── RecipeCard.tsx       # Used on Home (featured) & Browse pages
+│   │   ├── FilterBar.tsx        # Search & category/difficulty filters
+│   │   ├── Badge.tsx            # Reusable pill for difficulty/dietary tags
+│   │   ├── FormField.tsx        # Accessible label + input + inline error
+│   │   ├── ConfirmModal.tsx     # Reusable delete confirmation dialog
+│   │   └── ProtectedRoute.tsx   # Auth guard for Create/Edit routes
+│   ├── pages/
+│   │   ├── HomePage.tsx         # Hero + featured recipes
+│   │   ├── RecipesPage.tsx      # Full searchable/filterable list
+│   │   ├── RecipeDetailPage.tsx # Dynamic route (/recipes/:id)
+│   │   ├── RecipeFormPage.tsx   # Shared Create (/new) & Edit (/edit/:id)
+│   │   ├── LoginPage.tsx        # Simulated login
+│   │   └── NotFoundPage.tsx     # 404 catch-all route
+│   ├── services/
+│   │   └── recipeService.ts     # Centralized fetch() & simulated latency
+│   ├── store/
+│   │   ├── useRecipeStore.ts    # Zustand store for recipes & CRUD state
+│   │   └── useAuthStore.ts      # Zustand store for simulated auth & token
+│   ├── types/
+│   │   └── recipe.ts            # Strict TypeScript interfaces (no `any`)
+│   ├── tests/                   # 5+ Vitest / React Testing Library tests
+│   ├── App.tsx                  # HashRouter & route definitions
+│   └── main.tsx
+├── submission.txt
+├── README.md
+└── vite.config.ts
